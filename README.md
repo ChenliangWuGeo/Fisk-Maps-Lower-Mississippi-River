@@ -21,7 +21,7 @@ The scripts use MATLAB tables, `exportgraphics`-era graphics and statistical fun
 ## Plotting functions
 
 | Function | Figure |
-|---|---|---|
+|---|---|
 | `plotSpatialDepthWidth` | Spatial channel-belt thickness and width  |
 | `plotSpatialSinuositySlope` | Spatial sinuosity and slope  |
 | `plotSpatialCutoff` | Spatial cutoff statistics; produces two figures  |
