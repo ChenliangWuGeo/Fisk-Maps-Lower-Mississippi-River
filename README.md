@@ -20,15 +20,15 @@ plotSpatialDepthWidth
 The scripts use MATLAB tables, `exportgraphics`-era graphics and statistical functions such as `prctile`. MATLAB R2025b was used in the original project. 
 ## Plotting functions
 
-| Function | Figure | Original script |
+| Function | Figure |
 |---|---|---|
-| `plotSpatialDepthWidth` | Spatial channel-belt thickness and width | `plotSpatialDepthWidth.m` |
-| `plotSpatialSinuositySlope` | Spatial sinuosity and slope | `plotSpatialSinuositySlope.m` |
-| `plotSpatialCutoff` | Spatial cutoff statistics; produces two figures | `plotSpatialCutoff.m` |
-| `plotTemporalDepthWidth` | Temporal thickness and width | `plotTemporalDepthWidth.m` |
-| `plotTemporalSinuositySlope` | Temporal sinuosity and slope anomalies | `plotTemporalSinuositySlope.m` |
-| `plotTemporalCutoff` | Temporal cutoff statistics | `plotTemporalCutoff.m` |
-| `plotSamplingDistribution` | Spatial coverage of depth and width samples | `plotFiskSamplingDistribution.m` |
+| `plotSpatialDepthWidth` | Spatial channel-belt thickness and width  |
+| `plotSpatialSinuositySlope` | Spatial sinuosity and slope  |
+| `plotSpatialCutoff` | Spatial cutoff statistics; produces two figures  |
+| `plotTemporalDepthWidth` | Temporal thickness and width  |
+| `plotTemporalSinuositySlope` | Temporal sinuosity and slope anomalies  |
+| `plotTemporalCutoff` | Temporal cutoff statistics  |
+| `plotSamplingDistribution` | Spatial coverage of depth and width samples |
 
 
 ## Data
@@ -41,8 +41,8 @@ The scripts use MATLAB tables, `exportgraphics`-era graphics and statistical fun
 |---|---|
 | `bar_thickness_polygon_means.csv` | `stage`, `RK_km`, `bar_thickness_m` |
 | `other_depth_polygon_means.csv` | `stage`, `RK_km`, `channel_belt_thickness_m` |
-| `bar_thickness_points.csv` | `well_id`, `polygon_fid`, `stage`, `RK_km`, `bar_thickness_m`, with QC flags removed |
-| `other_depth_points.csv` | `well_id`, `polygon_uid`, `stage`, `RK_km`, `channel_belt_thickness_m`, with QC flags removed |
+| `bar_thickness_points.csv` | `well_id`, `polygon_fid`, `stage`, `RK_km`, `bar_thickness_m` |
+| `other_depth_points.csv` | `well_id`, `polygon_uid`, `stage`, `RK_km`, `channel_belt_thickness_m` |
 
 `RK_km` is river kilometer and thickness columns are in meters. Source-table coordinate units, MAT variable definitions.
 
