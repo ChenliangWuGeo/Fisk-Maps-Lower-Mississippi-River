@@ -34,7 +34,7 @@ The scripts use MATLAB tables, `exportgraphics`-era graphics and statistical fun
 ## Data
 
 - `data_processed/`: six MATLAB MAT files. These are the actual processed plotting inputs and retain their full structure, required by the scripts.
-- `data_repository/source_data/`: prepared source CSV files for pre-cutoff and post-cutoff centerlines, channel-fill, width and reference coordinates; they are not read directly by the included plotting functions.
+- `data_repository/source_data/`: prepared source CSV files for pre-cutoff and post-cutoff centerlines, channel-fill, width and reference coordinates; they are not read directly by the included plotting functions. All spatial coordinates (`x`, `y`) in the centerline and sample-point datasets use NAD27 / Louisiana South (EPSG:26782). Coordinate units are US survey feet.
 - `data_repository/processed_data/`: two polygon-level CSV files read by the temporal depth/width plot, reduced to the three columns it reads, plus two observation-level CSVs with sample identifiers, stage, position, thickness. The observation-level CSVs are included for data transparency, but are not read directly by these functions. Rows and values were retained when columns were selected.
 
 | CSV | Columns |
